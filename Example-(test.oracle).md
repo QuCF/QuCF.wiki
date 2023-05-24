@@ -27,14 +27,16 @@ CIRCUITS_DECLARATION
 END_CIRCUITS_DECLARATION
 
 
-MAIN_CIRCUIT   A        // circuit whose output quantum state will be generated
+// the circuit whose output quantum state will be generated:
+MAIN_CIRCUIT   A        
         INPUT_STATE  0                  // zero input state;
 	INPUT_STATE  2 reg_x 1 reg_y 0  // input state where reg_x = |1> = |0001> (nx = 4), reg_y = |0> = |000>
 	INPUT_STATE  2 reg_x 6 reg_y 2  // reg_x = |6> = |0110>, reg_y = |2> = |010>
 END_MAIN_CIRCUIT
 
 
-CIRCUIT_STRUCTURE B  // description of the circuit B;
+// description of the circuit B;
+CIRCUIT_STRUCTURE B  
 	gate X  reg_z 2 end_gate
 	gate X  reg_z 1      control reg_z 2 end_gate
 	gate H  reg_z 4      control reg_z 2 end_gate
@@ -42,7 +44,8 @@ CIRCUIT_STRUCTURE B  // description of the circuit B;
 END_CIRCUIT_STRUCTURE
 
 
-CIRCUIT_STRUCTURE A //description of the circuit A;
+// description of the circuit A;
+CIRCUIT_STRUCTURE A  
 	icircuit B 1 reg_x 14  control reg_x 1 ocontrol reg_y 4 end_circuit
 END_CIRCUIT_STRUCTURE
 ```
