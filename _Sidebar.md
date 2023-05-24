@@ -1,4 +1,4 @@
-* [Home](https://github.com/ivanNovikau/QSVT_framework/wiki)
+* [Home](https://github.com/QuCF/QuCF/wiki)
 * [Register pattern](https://github.com/ivanNovikau/QSVT_framework/wiki/Register-pattern)
 * [Section CONSTANTS](https://github.com/ivanNovikau/QSVT_framework/wiki/Section-CONSTANTS) 
 * [Section OPTIONS](https://github.com/ivanNovikau/QSVT_framework/wiki/Section-OPTIONS)
