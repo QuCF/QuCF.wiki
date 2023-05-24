@@ -1,7 +1,7 @@
 ```
 // Assume this text is saved in a file called test.oracle.
 // To generate and emulate the circuit described here, type in shell:
-//              [dir-of-QuCF]/build_qucf/QuCF test ./
+//              [dir-to-QuCF]/build_qucf/QuCF test ./
 
 
 CONSTANTS
