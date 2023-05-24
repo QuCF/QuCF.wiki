@@ -19,27 +19,30 @@ END_OPTIONS
 
 
 CIRCUITS_DECLARATION
-	A   2 x <nx> 1 y 3 0   // circuit A with two registers, x (with nx qubits) and y (with 5 qubits): x - ancilla register; 
-	B   1 z 3 1            // circuit B with a single register z, where there are three qubits.
+        // circuit A with two registers, reg_x (with nx qubits) and reg_y (with 5 qubits): reg_x is an ancilla register; 
+	A   2 reg_x <nx> 1 reg_y 3 0
+
+        // circuit B with a single register reg_z, where there are three qubits.   
+	B   1 reg_z 3 1                
 END_CIRCUITS_DECLARATION
 
 
 MAIN_CIRCUIT   A        // circuit whose output quantum state will be generated
-        INPUT_STATE  0          // zero input state;
-	INPUT_STATE  2 x 1 y 0  // input state where x = |1> = |0001> (nx = 4), y = |0> = |000>
-	INPUT_STATE  2 x 6 y 2  // x = |6> = |0110>, y = |2> = |010>
+        INPUT_STATE  0                  // zero input state;
+	INPUT_STATE  2 reg_x 1 reg_y 0  // input state where reg_x = |1> = |0001> (nx = 4), reg_y = |0> = |000>
+	INPUT_STATE  2 reg_x 6 reg_y 2  // reg_x = |6> = |0110>, reg_y = |2> = |010>
 END_MAIN_CIRCUIT
 
 
 CIRCUIT_STRUCTURE B  // description of the circuit B;
-	gate X z 2 end_gate
-	gate X z 1 control z 2 end_gate
-	gate H z 4 control z 2 end_gate
-	gate Rx z 1 3.14 control z 4 end_gate
+	gate X  reg_z 2 end_gate
+	gate X  reg_z 1      control reg_z 2 end_gate
+	gate H  reg_z 4      control reg_z 2 end_gate
+	gate Rx reg_z 1 3.14 control reg_z 4 end_gate
 END_CIRCUIT_STRUCTURE
 
 
 CIRCUIT_STRUCTURE A //description of the circuit A;
-	icircuit B 1 x 14 control x 1 ocontrol y 4 end_circuit
+	icircuit B 1 reg_x 14  control reg_x 1 ocontrol reg_y 4 end_circuit
 END_CIRCUIT_STRUCTURE
 ```
