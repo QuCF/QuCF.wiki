@@ -1,21 +1,20 @@
-To describe a quantum circuit, to indicate indicate positions of quantum gates and control qubits, '.oracle' file uses `register patterns'.
-
-Register pattern indicates the number of registers to consider, the register name and an integer, which is converted into a bitstring:
+To describe a quantum circuit, to indicate indicate positions of quantum gates and control qubits, `.oracle` file uses `register pattern`.
+`Register pattern` indicates the number of registers `[n-regs]` to consider, and for each register in the pattern, it indicates a register name (`[name-reg-1]`, `[name-reg-2]` etc.) and an integer (`[int-1]`, `[int-2]` etc.) that is converted into a bitstring:
 ```
 [n-regs] [name-reg-1] [int-1] [name-reg-2] [int-2]...
 ```
-The registers and qubits within them are automatically sorted from less to more significant.
+The registers and qubits within the registers are sorted from least to more significant.
 
-If one needs only one register, one can omit the number of registers:
+If one needs only a single register in a pattern, one can omit the number of registers:
 ```
 [name-reg] [int]
 ```
-For instance, assume that out circuit has two registers, `v` and `s`, with 3 and 4 qubits, correspondingly.
+For instance, assume that a circuit has two registers, `v` and `s`, with 3 and 4 qubits, correspondingly.
 Then, the following pattern
 ```
 2 v 4 s 10
 ```
-means that one considers the bitstring `|100>` in the register `v`, and the bit array `|1010>` in the register `s`.
+means that one considers the bitstring `|100>` in the register `v`, and the bitstring `|1010>` in the register `s`.
 
-One can also have a negative integer. If the register `s` has 4 qubits, then `s -1` means `(2^4 - 1)` that corresponds to the bitstring `|1111>`.
+One can also have a negative integer. If the register `s` has 4 qubits, then `s -1` means `(2^4 - 1) = 15` that corresponds to the bitstring `|1111>`.
 Correspondingly, `s -2` means `(2^4 - 2)`, which is `|1110>`.
