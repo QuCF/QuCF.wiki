@@ -19,10 +19,10 @@ END_OPTIONS
 
 
 CIRCUITS_DECLARATION
-        // circuit A with two registers, reg_x (with nx qubits) and reg_y (with 5 qubits): reg_x is an ancilla register; 
+        // a circuit A with two registers, reg_x (with nx qubits) and reg_y (with 5 qubits): reg_x is an ancilla register; 
 	A   2 reg_x <nx> 1 reg_y 3 0
 
-        // circuit B with a single register reg_z, where there are three qubits.   
+        // a circuit B with a single register reg_z, where there are three qubits.   
 	B   1 reg_z 3 1                
 END_CIRCUITS_DECLARATION
 
