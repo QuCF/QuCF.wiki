@@ -1,4 +1,4 @@
-To describe a quantum circuit, to indicate indicate positions of quantum gates and control qubits, `.oracle` file uses `register pattern`.
+To describe a quantum circuit, to indicate indicate positions of quantum gates and control qubits, `.oracle` file uses `register patterns`.
 `Register pattern` indicates the number of registers `[n-regs]` to consider, and for each register in the pattern, it indicates a register name (`[name-reg-1]`, `[name-reg-2]` etc.) and an integer (`[int-1]`, `[int-2]` etc.) that is converted into a bitstring:
 ```
 [n-regs] [name-reg-1] [int-1] [name-reg-2] [int-2]...
