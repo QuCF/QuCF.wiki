@@ -8,3 +8,4 @@
 * [Condition nodes](https://github.com/QuCF/QuCF/wiki/Condition-nodes)
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
+* [Example](https://github.com/QuCF/QuCF/wiki/Example)
