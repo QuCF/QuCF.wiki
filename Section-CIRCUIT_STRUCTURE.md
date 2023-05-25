@@ -46,7 +46,7 @@ END_CIRCUIT_STRUCTURE
 ```
 
 In the example above, 
-`circuit OF -1 0 end_circuit` means that the qubits `v[0,1,2]` of the subcircuit `OF` are connected to the qubits `s[0,1,2]` of the circuit `U`.
+`circuit OF -1 end_circuit` means that the qubits `v[0,1,2]` of the subcircuit `OF` are connected to the qubits `s[0,1,2]` of the circuit `U`.
 
 `circuit OH 2 s 9 v 3 end_circuit`<br>
 Here, `2 s 9 v 3` describes the bitstring `|1001>` in the register `s` of the circuit `U` and the bitstring `|11>` in the register `v` of the circuit `U`. 
