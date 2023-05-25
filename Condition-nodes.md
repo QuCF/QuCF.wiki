@@ -20,6 +20,7 @@ In the above example:
 
 ## Filling control nodes
 Filling control nodes set dependence on the indicated state in the specified qubits within the specified registers, and set dependence on the opposite state in other qubits within the specified registers.
+
 Example: assume that the register `rx` has `1` qubit, the register `ry` has `3` qubits, and the register `rz` has `4` qubits. Then,
 ```
 gate H rx[0] control_e ry[0]                  end_gate
