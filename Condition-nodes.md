@@ -1,5 +1,6 @@
 Gates and subcircuits within a circuit can be controlled by other qubits called control nodes or control qubits.
 
+## Control by unit or zero states
 A standard way to specify condition nodes of a gate (or subcircuit) is to use the keywords `control` and `ocontrol`.
 The first one indicates the conditioning on a unit state of control qubit, while the latter indicates the conditioning on a qubit `= 0`. 
 
@@ -16,6 +17,22 @@ In the above example:
 - the gate `Rz(0.4)` acts on `v[0]` if `v[1] = v[2] = 1`, `s[0,1]=0`, `s[2]=0`.
 - one Hadamard gate on `v[0]` and one on `v[1]`, and each of these Hadamard gates is controlled by **both** `s[0]=1` and `s[1]=1`.
 
+
+## Filling control nodes
+Filling control nodes set dependence on the indicated state in the specified qubits within the specified registers, and set dependence on the opposite state in other qubits within the specified registers.
+Example: assume that the register `rx` has `1` qubit, the register `ry` has `3` qubits, and the register `rz` has `4` qubits. Then,
+```
+gate H rx[0] control_e ry[0]                  end_gate
+gate X rx[0] ocontrol_e 2 ry[1] rz[-1]        end_gate
+gate Y rz[0] control_e rz 6                     end_gate
+``` 
+-> the gate `H` is controlled by the unit state of the first qubit of the register `ry` and by the zero states of the second and third qubits of the same register.
+-> the `X` is controlled by the zero state of the qubit `ry[1]` and the last qubit of the register `rz`.
+Also, the same gate is controlled by the unit state of the second and third qubits of `ry`, and by the first, the second and the third qubits of `rz`.
+-> the `Y` gate is controlled by the unit state of `rz[1]` and `rz[2]`, and by the zero state of `rz[0]` and `rz[3]`.
+
+
+## Iterative control nodes
 For standard single-target gates such as `X`, `H` or `Ry` (but not `swap` or `adder1`), one can indicate iterative control nodes by using keywords `control_it` and `ocontrol_it`.
 
 ```
@@ -30,3 +47,4 @@ In the example above:
 - two Hadamard gates: one on `v[1]` and one on `v[2]`:
   - `H(v[0])` is controlled by `s[0]=1`, `s[2]=0`, and `s[3]=0`;
   - `H(v[1])` is controlled by `s[1]=1`, `s[2]=0`, and `s[3]=0`.
+
