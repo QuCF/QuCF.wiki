@@ -28,9 +28,9 @@ gate X rx[0] ocontrol_e 2 ry[1] rz[-1]        end_gate
 gate Y rx[0] control_e rz 6                   end_gate
 ``` 
 - the gate `H` is controlled by the unit state of the first qubit of the register `ry` and by the zero states of the second and third qubits of the same register.
-- the `X` is controlled by the zero state of the qubit `ry[1]` and the last qubit of the register `rz`.
-Also, the same gate is controlled by the unit state of the second and third qubits of `ry`, and by the first, the second and the third qubits of `rz`.
-- the `Y` gate is controlled by the unit state of `rz[1]` and `rz[2]`, and by the zero state of `rz[0]` and `rz[3]`.
+- the `X` gate is controlled by the zero states of the qubit `ry[1]` and of the last qubit of the register `rz`.
+Also, the same gate is controlled by the unit states of the first and third qubits of `ry`, and by the unit states of the first, the second and the third qubits of `rz`.
+- the `Y` gate is controlled by the unit states of `rz[1]` and `rz[2]`, and by the zero states of `rz[0]` and `rz[3]`.
 
 
 ## Iterative control nodes
