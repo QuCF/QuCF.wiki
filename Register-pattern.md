@@ -1,5 +1,7 @@
-To describe a quantum circuit, to indicate indicate positions of quantum gates and control qubits, `.oracle` file uses `register patterns`.
-`Register pattern` indicates the number of registers `[n-regs]` to consider, and for each register in the pattern, it indicates a register name (`[name-reg-1]`, `[name-reg-2]` etc.) and an integer (`[int-1]`, `[int-2]` etc.) that is converted into a bitstring:
+To set target qubits where gates or control nodes, `.oracle` file uses `register pattern`. 
+
+## Set target qubits by indicating an integer
+`Register pattern` indicates the number of registers `[n-regs]` where the desired target qubits are placed, and for each register in the pattern, it indicates a register name (`[name-reg-1]`, `[name-reg-2]` etc.) and an integer (`[int-1]`, `[int-2]` etc.) that is converted into a bitstring:
 ```
 [n-regs] [name-reg-1] [int-1] [name-reg-2] [int-2]...
 ```
@@ -18,3 +20,14 @@ means that one considers the bitstring `|100>` in the register `v`, and the bits
 
 One can also have a negative integer. If the register `s` has 4 qubits, then `s -1` means `(2^4 - 1) = 15` that corresponds to the bitstring `|1111>`.
 Correspondingly, `s -2` means `(2^4 - 2)`, which is `|1110>`.
+
+## Set target qubits by indicating an array of qubit indices
+`Register pattern` indicates the number of target registers, their names, but now for each register the pattern indicates an array with qubit indices where the target qubits are placed. Each array is indicated by square brackets where indices are separated by blank space.
+A qubit with the index zero is the least significant qubit in the register.
+
+```
+gate H 2 rx [0 1 3] ry [2] control rz [1] end_gate
+```
+
+Here, Hadamard gates are placed at the first (least significant, the very bottom qubit in a register), second and fourth qubits in the register `rx`, and at the third qubit in the register `ry`.
+Moreover, each Hadamard gate is controlled by the unit state of the second qubit in the register `rz`.
