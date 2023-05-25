@@ -26,8 +26,8 @@ Here, `register pattern` indicates the number of target registers, also the regi
 A qubit with the index zero is the least significant qubit in the register.
 
 ```
-gate H 2 rx [0 1 3] ry [2] control rz [1] end_gate
+gate H 2 rx [0 1 3] ry [2] control rz [-1 -2] end_gate
 ```
 
-Here, Hadamard gates are placed at the first (least significant, the very bottom qubit in a register), second and fourth qubits in the register `rx`, and at the third qubit in the register `ry`.
-Moreover, each Hadamard gate is controlled by the unit state of the second qubit in the register `rz`.
+Here, Hadamard gates are placed at the first (least significant, the very bottom qubit in a register in a cricuit), second and fourth qubits in the register `rx`, and at the third qubit in the register `ry`.
+Moreover, each Hadamard gate is controlled by the unit states of the last (the most significant, the topmost qubit in a register in a circuit) and the second-to-last qubits in the register `rz`.
