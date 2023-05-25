@@ -40,7 +40,7 @@ CIRCUITS_DECLARATION
 END_CIRCUITS_DECLARATION
 
 CIRCUIT_STRUCTURE U
-   circuit OF -1          0 end_circuit
+   circuit OF -1            end_circuit
    circuit OH 2 s 9 v 3     end_circuit
 END_CIRCUIT_STRUCTURE
 ```
@@ -57,6 +57,6 @@ These bitstrings are converted into the array `[ v[1], v[0], s[3], s[0] ]`, and 
 `OH: s[2] -> U: v[0]`<br>
 `OH: s[3] -> U: v[1]`
 
-If one wants to create a complex conjugated gate or subcircuit, one should use `igate` and `icircuit`:<br>
+If one wants to create a Hermitian adjoint gate or subcircuit, one should use `igate` and `icircuit`:<br>
 `igate    ... end_gate`    <br>
 `icircuit ... end_circuit` <br>
