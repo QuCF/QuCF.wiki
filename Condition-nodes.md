@@ -24,7 +24,7 @@ Example: assume that the register `rx` has `1` qubit, the register `ry` has `3` 
 ```
 gate H rx[0] control_e ry[0]                  end_gate
 gate X rx[0] ocontrol_e 2 ry[1] rz[-1]        end_gate
-gate Y rz[0] control_e rz 6                     end_gate
+gate Y rz[0] control_e rz 6                   end_gate
 ``` 
 -> the gate `H` is controlled by the unit state of the first qubit of the register `ry` and by the zero states of the second and third qubits of the same register.
 -> the `X` is controlled by the zero state of the qubit `ry[1]` and the last qubit of the register `rz`.
