@@ -7,7 +7,8 @@ OPTIONS
    sel_print_output  all  
    flag_circuit 1         
    flag_tex     1         
-   tex_CL  10      
+   tex_CL  10
+   flag_matrix 1      
 END_OPTIONS            
 ```
 
@@ -24,3 +25,9 @@ Flag `flag_circuit`: if `1`, the code generates `.circuit` files. By default, `0
 Flag `flag_tex`: if `1`, the code generates `.tex` files. By default, `0`.
 
 Integer `tex-CL` is the length of each row in the `.tex` file. By default, `10`.
+
+Flag `flag_matrix`: if `1`, construct a matrix, whose size is defined by the total number of non-ancilla qubits `n-na` as `N = 1 << n-na`.
+It is assumed that all non-ancilla qubits are less significant than ancilla qubits. 
+Each input state (bitstring) in the non-ancilla qubits encodes a row index of the matrix.
+Bitstrings of output states in the non-ancilla qubits entangled with zero states in ancilla qubits encode column indices of nonzero matrix elements at the given row.
+Matrix values are encoded into amplitudes of these states.
