@@ -5,7 +5,7 @@
 * [Section CIRCUITS_DECLARATION](https://github.com/QuCF/QuCF/wiki/Section-CIRCUITS_DECLARATION)
 * [Section MAIN_CIRCUIT](https://github.com/QuCF/QuCF/wiki/Section-MAIN_CIRCUIT)
 * [Section CIRCUIT_STRUCTURE](https://github.com/QuCF/QuCF/wiki/Section-CIRCUIT_STRUCTURE)
-* [Control nodes](https://github.com/QuCF/QuCF/wiki/Condition-nodes)
+* [Control nodes](https://github.com/QuCF/QuCF/wiki/Control-nodes)
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
 * [Example](https://github.com/QuCF/QuCF/wiki/Example)
