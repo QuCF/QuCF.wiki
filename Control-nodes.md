@@ -57,7 +57,22 @@ After the keyword `do` one indicates all gates within the block.
 Controlled block ends with the keyword `end_with`.
 One can have several nested controlled blocks.
 
-For example:
+For example (assume that the considered circuit has three registers: `cc` with 3 qubits, `c` with 2 qubits, and `t` with 1 qubit):
+```
+with control_e c 1 do
+   gate H t[0] control cc[0] end_gate
+   with control cc[1] end_gate
+      gate X t[0] ocontrol cc[2] end_gate
+   end_with 
+   gate Y t[0] end_gate
+end_with
+gate Z t[0] end_gate
+```
+Here, the Hadamard gate acts if `c[0] = 1`, `c[1] = 0`, and `cc[0] = 1`.
+The `X` gate acts if `c[0] = 1`, `c[1] = 0`, `cc[1] = 1`, and `cc[2] = 0`.
+The `Y` gate acts if `c[0] = 1`, `c[1] = 0`.
+The `Z` gate does not have any control nodes.
+
 
 
 
