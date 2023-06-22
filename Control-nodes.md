@@ -49,3 +49,23 @@ In the example above:
   - `H(v[0])` is controlled by `s[0]=1`, `s[2]=0`, and `s[3]=0`;
   - `H(v[1])` is controlled by `s[1]=1`, `s[2]=0`, and `s[3]=0`.
 
+## Controlled block (with-block)
+If several gates are controlled by the same control qubits, one can put the gates in a controlled block to avoid repeating the same control nodes for each gate.
+Controlled block starts with the keyword `with` followed by the control nodes written as explained in previous sections.
+(However, after the `with`-keyword, one cannot indicate iterative control nodes.)
+After the keyword `do` one indicates all gates within the block.
+Controlled block ends with the keyword `end_with`.
+One can have several nested controlled blocks.
+
+For example:
+
+
+
+
+
+
+
+
+
+
+
