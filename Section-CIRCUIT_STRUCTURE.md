@@ -60,3 +60,18 @@ These bitstrings are converted into the array `[ v[1], v[0], s[3], s[0] ]`, and 
 If one wants to create a Hermitian adjoint gate or subcircuit, one should use `igate` and `icircuit`:<br>
 `igate    ... end_gate`    <br>
 `icircuit ... end_circuit` <br>
+
+Gates can also be read from another `.oracle` file by using the keyword `file` followed by the file name without `.oracle`.
+For example:
+```
+CIRCUIT_STRUCTURE U
+   gate H r[0] end_gate
+   file subcircuit_of_U
+END_CIRCUIT_STRUCTURE
+```
+where the file `subcircuit_of_U.oracle` is
+```
+gate X r[0] end_gate
+gate Y r[1] end_gate
+```
+Here, the circuit `U` reads gates from the file `subcircuit_of_U.oracle`. As a results, the the circuit `U` consists of a Hadarmard gate, a gate `X` and a gate `Y`.
