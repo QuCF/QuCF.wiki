@@ -22,8 +22,9 @@ One can also have a negative integer. If the register `s` has 4 qubits, then `s 
 Correspondingly, `s -2` means `(2^4 - 2)`, which is `|1110>`.
 
 ## Set target qubits by indicating an array of qubit indices
-Here, `register pattern` indicates the number of target registers, also the register names, but now for each register the pattern indicates an array with qubit indices where the target qubits are placed. Each array is indicated by square brackets where indices are separated by blank space.
-A qubit with the index zero is the least significant qubit in the register.
+Here, `register pattern` indicates the number of target registers and the register names that should be considered, but now for each register the pattern indicates an array with qubit indices where the target qubits are placed. 
+Each array is indicated by square brackets where indices are separated by blank space.
+A qubit with the index zero is the `least significant qubit` in the register.
 
 ```
 gate H 2 rx [0 1 3] ry[2] control rz[-1 -2] end_gate
