@@ -33,22 +33,6 @@ Also, the same gate is controlled by the unit states of the first and third qubi
 - the `Y` gate is controlled by the unit states of `rz[1]` and `rz[2]`, and by the zero states of `rz[0]` and `rz[3]`.
 
 
-## Iterative control nodes
-For standard single-target gates such as `X`, `H` or `Ry` (but not `swap` or `adder1`), one can indicate iterative control nodes by using keywords `control_it` and `ocontrol_it`.
-
-```
-gate X  v 3  control_it s 3               end_gate
-gate H  v 6  control_it s 3 ocontrol s 12 end_gate
-```
-
-In the example above:
-- one has one `X` gate on `v[0]` and one `X` gate on `v[1]`; 
-  - the first `X` gate is controlled by `s[0]=1`;
-  - the second `X` gate is controlled by `s[1]=1`;
-- two Hadamard gates: one on `v[1]` and one on `v[2]`:
-  - `H(v[0])` is controlled by `s[0]=1`, `s[2]=0`, and `s[3]=0`;
-  - `H(v[1])` is controlled by `s[1]=1`, `s[2]=0`, and `s[3]=0`.
-
 ## Controlled block (with-block)
 If several gates are controlled by the same control qubits, one can put the gates in a controlled block to avoid repeating the same control nodes for each gate.
 Controlled block starts with the keyword `with` followed by the control nodes written as explained in previous sections.
@@ -72,6 +56,27 @@ Here, the Hadamard gate acts if `c[0] = 1`, `c[1] = 0`, and `cc[0] = 1`.
 The `X` gate acts if `c[0] = 1`, `c[1] = 0`, `cc[1] = 1`, and `cc[2] = 0`.
 The `Y` gate acts if `c[0] = 1`, `c[1] = 0`.
 The `Z` gate does not have any control nodes.
+
+
+
+
+
+
+<!--- ## Iterative control nodes
+For standard single-target gates such as `X`, `H` or `Ry` (but not `swap` or `adder1`), one can indicate iterative control nodes by using keywords `control_it` and `ocontrol_it`.
+
+```
+gate X  v 3  control_it s 3               end_gate
+gate H  v 6  control_it s 3 ocontrol s 12 end_gate
+```
+
+In the example above:
+- one has one `X` gate on `v[0]` and one `X` gate on `v[1]`; 
+  - the first `X` gate is controlled by `s[0]=1`;
+  - the second `X` gate is controlled by `s[1]=1`;
+- two Hadamard gates: one on `v[1]` and one on `v[2]`:
+  - `H(v[0])` is controlled by `s[0]=1`, `s[2]=0`, and `s[3]=0`;
+  - `H(v[1])` is controlled by `s[1]=1`, `s[2]=0`, and `s[3]=0`. --->
 
 
 
