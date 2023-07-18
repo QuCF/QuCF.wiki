@@ -29,7 +29,7 @@ The implementation of the gate is based on the `AdderFixed` (see Ref. [[7]](http
 gate ComparatorFixed [target_qubits] <predefined_uint> [qus_comp] end_gate
 ```
 Inverts the most significant qubit in `[qus_comp]` if `<predefined_uint>` is strictly larger than the unsigned integer encoded within `[target_qubits]`. 
-The qubits `[target_qubits]` and the less significant qubit in `[qus_comp]` (which are used for the computation within the gate) are left untouched.
+The qubits `[target_qubits]` and the less significant qubit in `[qus_comp]` (which is used for the computation within the gate) are left untouched.
 
 The implementation of the gate is based on the `SubtractorFixed` (see Ref. [[7]](https://github.com/QuCF/QuCF/wiki/References)).
 
