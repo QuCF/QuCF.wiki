@@ -4,7 +4,7 @@ The `QuCF` constructs and emulates a quantum circuit from a `.oracle` file.
 ## Assumptions
 * The qubit with the lowest priority is placed at the bottom of the circuit.
 * It is assumed in the code that ancillae (local within an oracle or global within the whole circuit) have higher priority than state qubits.
-* The order of qubits (registers) within register pattern is not taken into account since the corresponding qubits within the pattern are sorted afterwards.
+* The order of qubits (registers) within [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern) is not taken into account since the corresponding qubits within the pattern are sorted afterwards.
 
 ## Input file 
 The input file, `[name].oracle`, is a plain text file. 
