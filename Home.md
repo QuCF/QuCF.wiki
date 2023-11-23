@@ -1,6 +1,9 @@
 # QuCF
 The `QuCF` constructs and emulates a quantum circuit from a `.oracle` file.
 
+## Assumptions
+It is assumed in the code that ancillae (local within an oracle or global within the whole circuit) have higher priority than state qubits.
+
 ## Input file 
 The input file, `[name].oracle`, is a plain text file. 
 Comments are indicated by the `//` symbol.  
