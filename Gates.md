@@ -80,6 +80,24 @@ gate Rc [target_qubits] <az> <ay> [control] end_gate
 ```
 Here, `<az>`, `<ay>` are constants that can be defined in the [CONSTANTS section](https://github.com/QuCF/QuCF/wiki/Section-CONSTANTS) or written directly as numbers.
 
+## Rc gate in a gadget
+```
+gate Rc_gadget [target_qubit] [counter_qubits] [filename_angles] [control] end_gate
+```
+This is a gate which is activated within compression gadget.
+If within compression gadget, this gate applies `Rc(az[ig], ay[ig])` to the `target_qubit` where `ig = [0,Nc)` is an integer index encoded as a bitstring on the `counter_qubits`, and where the `counter_qubits` have `nc = log2(Nc)` qubits.
+The angles should be provided in the `[filename_angles].hdf5` file.
+
+## Compression gadget
+```
+gate CompressionGadget [counter_qubits] [U] [qubits_U] <N_mult> end_gate
+```
+If the operator `U` block-encodes a matrix `A`, then the [compression gadget](https://arxiv.org/abs/2208.06941)) computes a product of `N_mult` matrices `A`.
+The action of the product on the initial state is entangled with the zero state on the ancillae of `U` and on the qubits `counter_qubits`.
+The bit with the highest priority in `counter_qubits` is used for inner computations (to implement an adder).
+Here, the size of `counter_qubits` is `nc >= log2(N_mult) + 1`.
+
+
 ## Quantum Fourier Transform
 ```
 gate Fourier [target_qubits] [control] end_gate
