@@ -8,7 +8,10 @@ OPTIONS
    flag_circuit 1         
    flag_tex     1         
    tex_CL  10
-   flag_matrix 1      
+   flag_matrix 1   
+
+   flag_output_qsp    1
+   flag_output_gadget 1
 END_OPTIONS            
 ```
 
@@ -31,3 +34,7 @@ It is assumed that all non-ancilla qubits are less significant than ancilla qubi
 Each input state (bitstring) in the non-ancilla qubits encodes a row index of the matrix.
 Bitstrings of output states in the non-ancilla qubits entangled with zero states in ancilla qubits encode column indices of nonzero matrix elements at the given row.
 Matrix values are encoded into amplitudes of these states.
+
+The flag `flag_output_qsp` is used to output data from QSP Hamiltonian simulations.
+
+The flag `flag_output_gadget` is used to output data from compression gadget.
