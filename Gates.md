@@ -128,6 +128,13 @@ For the given integer `j` encoded as a bitstring in `[condition-qubits]`, the ga
 The qubits `[anc-rotations]` and `[condition-qubits]` are written as [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern).
 
 
+## Selector 
+```
+gate SelectorPower [selector-qubits] [name-U] [qubits-where-U-sits] end_gate
+```
+The gate creates powers of the operator (subcircuit) `name-U`.
+The power of the operator is chosen by the integer encoded into the qubits `selector-qubits`.
+
 
 ## Phase Estimation
 ```
