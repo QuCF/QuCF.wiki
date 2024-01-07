@@ -9,4 +9,4 @@
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
 * [Example](https://github.com/QuCF/QuCF/wiki/Example)
-* [ASE](https://github.com/QuCF/QuCF/wiki/Block-encoding-of-the-matrix-for-the-modeling-anomalous-skin-effect)
+* [ASE](https://github.com/QuCF/QuCF/wiki/ASE)
