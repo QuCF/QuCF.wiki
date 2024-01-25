@@ -187,25 +187,5 @@ All ancilla qubits must be more significant than (in the circuit, must be above 
 The ancillae `[qsvt-ancillae]` must be more significant than the qubits `[BE-qubits]`.
 
 
-### QSP-based Linear Combination of Hamiltonian Simulations (LCHS)
-```
-gate LCHS_QSP [U_t_step]  [target_qubits_U] <Nt> [Ow] [target_qubits_Ow] end_gate
-```
-The [QSP](https://quantum-journal.org/papers/q-2019-07-12-163/)-based 
-[LCHS](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.131.150603) is 
-an algorithm used to perform Hamiltonian simulations (modeling of initial-value problems) with non-Hermitian Hamiltonians where the modeling of short time intervals is performed by using the original fully-coherent [Quantum Signal Processing](https://quantum-journal.org/papers/q-2019-07-12-163/).
-Due to the full coherence, the QSP-based LCHS does not need compression gadgets.
-The LCHS represents a weighted sum of short-time-interval Hamiltonian simulations and is implemented as Linear Combination of Unitaries (LCU) circuit.
-
-Here, the oracle `[U_t_step]` sitting on `[target_qubits_U] ` is the operator implementing Hamiltonian simulation of a single short time. 
-The oracle `[U_t_step]` should contain also the selector for the LCU.
-The integer `<Nt>` is the number of short time intervals. 
-The oracle `[Ow]` sitting on `[target_qubits_Ow]` is the operator computing the weights of the LCU.
-
-Both the oracle `[U_t_step]` and `[Ow]` sit on some register `rk` which encodes indices of the sum calculated by the LCU.
-The register `rk` in the oracle `[Ow]` should be indicated as a non-ancilla register in the [CIRCUITS_DECLARATION](https://github.com/QuCF/QuCF/wiki/Section-CIRCUITS_DECLARATION) section.
-The register `rk` in the oracle `[U_t_step]` should be indicated as an ancilla register.
-
-
 
 
