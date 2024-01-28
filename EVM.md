@@ -6,3 +6,5 @@ To compute the D matrix, one needs to comment the line:
 circuit  OH -1   end_circuit
 ```
 in the description of the circuit `U_BE` in the file `BE.oracle`.
+
+The implementation of the block encoding via data compression can be found [here](https://github.com/QuCF/scripts-py/blob/main/jupyter-notebooks/KIN1D1D/constructor-FF.ipynb).
