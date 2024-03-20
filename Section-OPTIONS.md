@@ -36,5 +36,7 @@ Bitstrings of output states in the non-ancilla qubits entangled with zero states
 Matrix values are encoded into amplitudes of these states.
 
 The flag `flag_output_qsp` is used to output data from QSP Hamiltonian simulations.
+To output correct data from various QSP subcircuits, one should use different names for these subcircuits.
 
 The flag `flag_output_gadget` is used to output data from compression gadget.
+To output correct data from various compression gadgets, one should use different names for these gadgets.
