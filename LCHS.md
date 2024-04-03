@@ -9,5 +9,3 @@ LCHS simulations of linear test problems with weak (WD) and strong (SD) dissipat
 
 The analysis of the above cases is provided [here](https://github.com/QuCF/scripts-py/blob/main/jupyter-notebooks/NL/LCHS-test-MAIN.ipynb)
 
-## Koopman-von Neumann (KvN) simulation of a nonlinear problem
-
