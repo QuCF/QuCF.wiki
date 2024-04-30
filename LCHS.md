@@ -2,10 +2,11 @@
 
 ## Tests
 LCHS simulations of linear test problems with weak (WD) and strong (SD) dissipation can be found here:
-* WD with kmax = 10 and kmax = 100 using the LCHS circuit with `O_sqrt_w` oracle for computing LCHS weights: [link](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS-TEST-1)
-* SD with kmax = 10 and kmax = 100 using the LCHS circuit with `O_sqrt_w` oracle for computing LCHS weights: [link](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS-TEST-2)
-* WD with kmax = 10 and kmax = 100 using the LCHS circuit with `O_w` oracle for computing LCHS weights: [link](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS-TEST-10)
-* SD with kmax = 10 and kmax = 100 using the LCHS circuit with `O_w` oracle for computing LCHS weights: [link](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS-TEST-20)
+* The WD case with `kmax = 10` [with](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS/WD-kmax10-AA) and [without](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS/WD-kmax10-woAA) the AA of the LCHS weights
+* The WD case with `kmax = 40` [with](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS/WD-kmax40-AA) and [without](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS/WD-kmax40-woAA) the AA of the LCHS weights
+* The SD case with `kmax = 10` [with](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS/SD-kmax10-AA) the AA of the LCHS weights
+* The SD case with `kmax = 40` [with](https://github.com/QuCF/QuCF/tree/main/simulations/LCHS/SD-kmax40-AA) the AA of the LCHS weights
+
 
 The analysis of the above cases is provided [here](https://github.com/QuCF/scripts-py/blob/main/jupyter-notebooks/NL/LCHS-test-MAIN.ipynb)
 
