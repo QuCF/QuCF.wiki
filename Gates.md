@@ -24,12 +24,14 @@ Subtract `<predefined_uint>` from the unsigned integer encoded in `[target_qubit
 The qubit `[sign_qubit]` is inverted if the resulting difference is negative.
 The implementation of the gate is based on the `AdderFixed` (see Ref. [[7]](https://github.com/QuCF/QuCF/wiki/References)).
 
-## Comparator with a fixed unsigned integer
+## Comparison with a fixed unsigned integer
 ```
 gate ComparatorFixed [target_qubits] <predefined_uint> [qus_comp] end_gate
 ```
-The `[qus_comp]` must consist of two qubits.
-Inverts the most significant qubit in `[qus_comp]` if `<predefined_uint>` is strictly larger than the unsigned integer encoded within `[target_qubits]`. 
+The comparator inverts the most significant qubit in `[qus_comp]` if `<predefined_uint>` is strictly larger than the unsigned integer `uint_targ` encoded in `[target_qubits]`. 
+In other words, `qus_comp[-1]` is flipped when `uint_targ < predefined_uint`.
+
+The register `[qus_comp]` must consist of two qubits.
 The qubits `[target_qubits]` and the less significant qubit in `[qus_comp]` (which is used for the computation within the gate) are left untouched.
 
 The implementation of the gate is based on the `SubtractorFixed` (see Ref. [[7]](https://github.com/QuCF/QuCF/wiki/References)).
