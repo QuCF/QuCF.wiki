@@ -10,5 +10,4 @@
 * [References](https://github.com/QuCF/QuCF/wiki/References)
 * [Example](https://github.com/QuCF/QuCF/wiki/Example)
 * [EVM](https://github.com/QuCF/QuCF/wiki/EVM)
-* [LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
-* [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/KvN%E2%80%90LCHS)
+* [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
