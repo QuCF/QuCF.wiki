@@ -1,3 +1,0 @@
-# Modeling of a Koopman - von Neumann problem by using Linear Combination of Hamiltonian simulations
-The quantum circuit of the block-encoding oracle computing the KvN matrices is provided [here](https://github.com/QuCF/QuCF/blob/main/simulations/LCHS-KvN/kvn.oracle).
-The parameters for the BE oracle are computed by using the following python [notebook](https://github.com/QuCF/scripts-py/blob/main/jupyter-notebooks/NL/KvN-BE.ipynb).
