@@ -120,6 +120,18 @@ gate Fourier [target_qubits] [control] end_gate
 Here, `[target_qubits]` are the qubits where the QFT circuit will be placed.
 
 
+## DirDec gate
+```
+gate DirDec [qt] [qcs] [selector] [N-pars] [par-1] [par-2] ... [par-N]  [control] end_gate
+```
+This gate (subcircuit) encodes a function `F_i` determined by the key-word `[selector]` into the amplitudes of the superposition of states of the target qubit `qt` and condition qubits `qcs`. 
+If the number of the condition qubits `qcs` is `nc`, then the number of the function values is `Nc = 2^(nc)`.
+The values `F_i` with `i = 0, 1,... (Nc-1)` are computed using rotation gates, e.g. `Ry`, controlled by the condition qubits `qcs`, whose states encode the integer index `i`.
+Here, `[N-pars]` is the number of parameters necessary to describe the chosen function `[selector]`, and `[par-k]` is the `k`-th parameter of the function where `k = 1,2,...[N-pars]`.
+
+To know available keywords, i.e. `[selector]`, see the function `read_structure_dirdec` in `QCircuit.cpp`.
+For instance, if `[selector] = linear`, then `DirDec` encodes a vector of `Nc` values from `[par-1]` to `[par-2]` with the step `([par-2] - [par-1]) / (Nc - 1)`.
+ 
 ## SIN gate
 ```
 gate SIN [anc-rotations] <alpha0> <alpha1> [condition-qubits]  [control] end_gate
