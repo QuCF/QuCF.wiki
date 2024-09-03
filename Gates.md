@@ -186,9 +186,13 @@ gate QSVT [name] [qsvt-ancillae] [BE-circuit-name] [BE-qubits] [control] end_gat
 Here, the lower-case version of `[name]` is the unique name of the QSVT circuit. The QSVT parameters such as the `.hdf5` file name where the QSVT angles are given, are defined in a separate file called `[name].qsvt`, which is a simple text file:
 ```
 filename_angles [file-name-with-angles]
+n_repeat  [times-to-repeat]
 ```
 The `.hdf5` file `[file-name-with-angles]` should indicate the QSVT type (`matrix-inversion`, `hamiltonian-sim` etc.) and include the corresponding QSVT angles, as well as the QSVT parameters (QSVT approximation error, condition number for `matrix-inversion`, simulation time `hamiltonian-sim` etc.).
 The QSVT angles can be calculated e.g., by using [QSPPACK](https://github.com/qsppack/QSPPACK).
+For the `hamiltonian-sim`, the parameter `[times-to-repeat]` indicates how many times steps must be simulated, where each time step is computed by the QSP/QSVT angles defined in `[file-name-with-angles]` file.
+
+
 
 `[qsvt-ancillae]` - an ancilla (given as [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern)) where the QSVT single rotations are placed, and if necessary, an ancilla used to perform the Linear Combination of Unitaries (LCU) to construct an arbitrary (without definite parity) polynomial.
 
