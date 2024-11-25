@@ -11,7 +11,9 @@
 * [Example](https://github.com/QuCF/QuCF/wiki/Example)
 * [EVM](https://github.com/QuCF/QuCF/wiki/EVM)
 * [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
+* [OPT-LCHS](https://github.com/QuCF/QuCF/wiki/OPT-LCHS)
 * [Estimating QSVT angles](https://github.com/QuCF/QuCF/wiki/Estimating-QSVT-angles)
+
 
 
 
