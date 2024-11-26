@@ -13,6 +13,7 @@
 * [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
 * [OPT-LCHS](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
 * [Estimating QSVT angles](https://github.com/QuCF/QuCF/wiki/Estimating-QSVT-angles)
+* [QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
 
 
 
