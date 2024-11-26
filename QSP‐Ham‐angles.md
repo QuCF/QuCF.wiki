@@ -8,7 +8,7 @@ The code must be compiled first:
 ```
 git clone git@github.com:QuCF/scripts-py.git
 cd scripts-py/compute-QSP-angles/test-qsp/
-donet build
+dotnet build
 ```
 
 After the compilation, one can use [this script](https://github.com/QuCF/scripts-py/blob/main/tools/compute-QSP-angles.ipynb) for the computation of the QSP angles for Hamiltonian simulations.
