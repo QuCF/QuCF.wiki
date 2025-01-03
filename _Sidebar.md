@@ -13,9 +13,9 @@
 * [EVM](https://github.com/QuCF/QuCF/wiki/EVM)
 * [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
 * [OPT-LCHS](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
-* [Estimating QSVT angles](https://github.com/QuCF/QuCF/wiki/Estimating-QSVT-angles)
 * [Computing QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
 * [Computing QSVT angles](https://github.com/QuCF/QuCF/wiki/Computing-QSVT-angles)
+* [Estimating QSVT angles](https://github.com/QuCF/QuCF/wiki/Estimating-QSVT-angles)
 
 
 
