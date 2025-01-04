@@ -9,13 +9,14 @@
 * [Control nodes](https://github.com/QuCF/QuCF/wiki/Control-nodes)
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
-* [Example](https://github.com/QuCF/QuCF/wiki/Example)
 * [EVM](https://github.com/QuCF/QuCF/wiki/EVM)
 * [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
 * [OPT-LCHS](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
 * [Computing QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
 * [Computing QSVT angles](https://github.com/QuCF/QuCF/wiki/Computing-QSVT-angles)
 * [Estimating QSVT angles](https://github.com/QuCF/QuCF/wiki/Estimating-QSVT-angles)
+* [Example: a trivial circuit](https://github.com/QuCF/QuCF/wiki/Example)
+* [Example: matrix inversion](https://github.com/QuCF/QuCF/wiki/Example:-matrix-inversion)
 
 
 
