@@ -15,7 +15,6 @@
 * [Computing QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
 * [Computing QSVT angles](https://github.com/QuCF/QuCF/wiki/Computing-QSVT-angles)
 * [Estimating QSVT angles](https://github.com/QuCF/QuCF/wiki/Estimating-QSVT-angles)
-* [Example: a trivial circuit](https://github.com/QuCF/QuCF/wiki/Example)
 * [Example: matrix inversion](https://github.com/QuCF/QuCF/wiki/Example:-matrix-inversion)
 
 
