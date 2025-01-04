@@ -9,4 +9,4 @@ Quantum circuits for various numerical tests with the estimated QSVT angles can 
 The notebooks for the post-processing of the numerical tests can be found [here](https://github.com/QuCF/scripts-py/tree/estimating-QSVT-angles/jupyter-notebooks/MI-estimation).
 
 REMARK: the git repository does not contain estimated QSVT angles for the condition numbers larger than `1e5`.
-One can compute them by using [this script](https://github.com/QuCF/scripts-py/blob/estimating-QSVT-angles/tools/MI-est-qsvt.ipynb) by changing `kappa_goal_` there.
+One can compute them by using [this script](https://github.com/QuCF/scripts-py/blob/estimating-QSVT-angles/tools/MI-est-qsvt.ipynb) by changing `kappa_goal_`.
