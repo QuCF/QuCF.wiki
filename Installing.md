@@ -52,4 +52,3 @@ If necessary, adjust the `CMakeLists.txt` files in the above folders (for instan
    qucf_pol="[QuCF]/QuCF/build_polynomial/approx_polyn"
    qucf_angles="[QuCF]/QuCF/build_angles/compute_angles"
 ```
-where `[QuCF]` is the root folder where QuCF and script-py codes have been cloned to.
