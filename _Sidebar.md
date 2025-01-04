@@ -1,5 +1,5 @@
 * [Home](https://github.com/QuCF/QuCF/wiki)
-* [Installing](https://github.com/QuCF/QuCF/wiki/Installing)
+* [Installation](https://github.com/QuCF/QuCF/wiki/Installing)
 * [Register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern)
 * [Section CONSTANTS](https://github.com/QuCF/QuCF/wiki/Section-CONSTANTS) 
 * [Section OPTIONS](https://github.com/QuCF/QuCF/wiki/Section-OPTIONS)
