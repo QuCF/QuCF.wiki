@@ -10,8 +10,11 @@ The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (
 * The first added register is the most significant and it is placed at the top of the circuit.
 
 ## Input file 
-The input file, `[name].oracle`, is a plain text file. 
-Comments are indicated by the symbol `//`.  
+* The input file, `[name].oracle`, is a plain text file. 
+* Comments are indicated by the symbol `//`.  
+* This file has several sections describing constants, output options, quantum circuits, etc.
+* Several quantum circuits can be described in the same `.oracle` file but only one is simulated. 
+* A quantum circuit can be used as a subcircuit (block, oracle) of another circuit.
 
 
 
