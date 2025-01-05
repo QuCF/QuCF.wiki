@@ -1,34 +1,49 @@
-The location of qubits within registers in `.oracle` files is described using the so-called `register pattern`.
+The qubits which should be addressed by a gate within a register in an `.oracle` file are described using the so-called `register pattern`.
+A typical `register pattern` is
+```
+[n-regs] [name-reg-1] [qubit-loc-1] [name-reg-2] [qubit-loc-2]...
+```
+where `[n-regs]` is the number of registers to address, `[name-reg-j]` is name of the `j`-th register, 
+and `[qubit-loc-j]` is the location of qubits to address in the `j`-th register.
+The qubits in the entire pattern are sorted from the least to the most significant.
+The locations `[qubit-loc-j]` can be described using either an integer, or an array of integers.
 
-## Set target qubits by indicating an integer
-`Register pattern` indicates the number of registers `[n-regs]` where the desired target qubits are placed, and for each register in the pattern, it indicates a register name (`[name-reg-1]`, `[name-reg-2]` etc.) and an integer (`[int-1]`, `[int-2]` etc.) that is converted into a bitstring:
+If one needs only a single register, one can omit the number of registers:
 ```
-[n-regs] [name-reg-1] [int-1] [name-reg-2] [int-2]...
-```
-The registers and qubits within the registers are sorted from least to more significant.
+[name-reg] [qubit-loc]
+``` 
 
-If one needs only a single register in a pattern, one can omit the number of registers:
-```
-[name-reg] [int]
-```
-For instance, assume that a circuit has two registers, `v` and `s`, with 3 and 4 qubits, correspondingly.
+## Using integers to indicate the location of qubits
+In this case, `[qubit-loc-j]` is some integer `int`.
+`QuCF` converts `int` into a bitstring (an array of bits).
+The bits equal to `1` indicate qubits which should be addressed.
+
+For instance, let's assume that our circuit has two registers, `v` and `s`, with `3` and `4` qubits, correspondingly.
 Then, the following pattern
 ```
 2 v 4 s 10
 ```
-means that one considers the bitstring `|100>` in the register `v`, and the bitstring `|1010>` in the register `s`.
+means that one addresses to
+* the most-significant qubit in the register `v`, because the integer `4` has the bitstring `100`.
+* the second and fourth qubits in the register `s`, because the integer `10` has the bitstring `1010`.
 
-One can also have a negative integer. If the register `s` has 4 qubits, then `s -1` means `(2^4 - 1) = 15` that corresponds to the bitstring `|1111>`.
-Correspondingly, `s -2` means `(2^4 - 2)`, which is `|1110>`.
+One can also have a negative integer, `-k`, which corresponds to the positive integer `2^n - k`, where `^` is the exponentiation operator, and `n` is the number of qubits in a considered register.
+For instance, `s -1` corresponds to `s 15`, and `v -2` corresponds to `v 6`.
 
-## Set target qubits by indicating an array of qubit indices
-Here, `register pattern` indicates the number of target registers and the register names that should be considered, but now for each register the pattern indicates an array with qubit indices where the target qubits are placed. 
+## Using an array of integers to indicate the location of qubits
+In this case, `[qubit-loc-j]` is represented by an array of integers.
+Each integer indicates a qubit index within a register. 
 Each array is indicated by square brackets where indices are separated by blank space.
-A qubit with the index zero is the `least significant qubit` in the register.
+A qubit with the index `0` is the `least significant qubit` in the register.
 
-```
-gate H 2 rx [0 1 3] ry[2] control rz[-1 -2] end_gate
-```
+The index `-k` corresponds to the positive integer `2^n - k`, where `^` is the exponentiation operator, and `n` is the number of qubits in a considered register.
+For example, `-1` corresponds to the `most significant qubit` in the register.  
 
-Here, Hadamard gates are placed at the first (least significant, the very bottom qubit in a register in a cricuit), second and fourth qubits in the register `rx`, and at the third qubit in the register `ry`.
-Moreover, each Hadamard gate is controlled by the unit states of the last (the most significant, the topmost qubit in a register in a circuit) and the second-to-last qubits in the register `rz`.
+For instance, let's assume that our circuit has two registers, `v` and `s`, with `3` and `4` qubits, correspondingly.
+Then, the following pattern
+```
+2 v [0 -1] s [1 3]
+```
+means that one addresses to
+* the least-significant (the first) and most-significant (the third) qubits in the register `v`
+* the second and fourth (the most significant) qubits in the register `s`
