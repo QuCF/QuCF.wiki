@@ -43,7 +43,8 @@ and
    cmake ./
    cmake --build ./
 ```
-If necessary, adjust the `CMakeLists.txt` files in the above folders (for instance, change `CUDA_ARCHITECTURES`,  `CMAKE_CUDA_COMPILER`, or `CMAKE_CUDA_TOOLKIT_INCLUDE_DIRECTORIES`).
+If necessary, adjust the `CMakeLists.txt` files in the above folders (for instance, change `CUDA_ARCHITECTURES`).
+# If necessary, adjust the `CMakeLists.txt` files in the above folders (for instance, change `CUDA_ARCHITECTURES`,  `CMAKE_CUDA_COMPILER`, or `CMAKE_CUDA_TOOLKIT_INCLUDE_DIRECTORIES`).
 
 
 
