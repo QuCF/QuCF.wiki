@@ -1,6 +1,15 @@
 # QuCF
 The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (text) file.
 
+## Input file 
+* The input file, `[name].oracle`, is a plain text file. 
+* Comments are indicated by the symbol `//`.  
+* This file has several sections describing constants, output options, quantum circuits, etc.
+* Several quantum circuits can be described in the same `.oracle` file but only one is simulated. 
+* A quantum circuit can be used as a subcircuit (block, oracle) of another circuit.
+* The location of qubits within registers is described using the so-called [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern).
+
+
 ## Assumptions
 * The qubit with the lowest priority (the least significant qubit) is located at the bottom of the circuit, and it is the rightmost qubit in the state vector.
 * It is assumed in the code that ancillary qubits have higher priority than state qubits.
@@ -9,12 +18,7 @@ The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (
 * The register size refers to the number of qubits in the register.
 * The first added register is the most significant and it is placed at the top of the circuit.
 
-## Input file 
-* The input file, `[name].oracle`, is a plain text file. 
-* Comments are indicated by the symbol `//`.  
-* This file has several sections describing constants, output options, quantum circuits, etc.
-* Several quantum circuits can be described in the same `.oracle` file but only one is simulated. 
-* A quantum circuit can be used as a subcircuit (block, oracle) of another circuit.
+
 
 
 
