@@ -7,7 +7,7 @@ The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (
 * This file has several sections describing constants, output options, quantum circuits, etc.
 * Several quantum circuits can be described in the same `.oracle` file but only one is simulated. 
 * A quantum circuit can be used as a subcircuit (block, oracle) of another circuit.
-* The location of qubits within registers is described using the so-called [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern).
+* The qubits which should be addressed by a gate within a register is described using the so-called [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern).
 
 
 ## Assumptions
