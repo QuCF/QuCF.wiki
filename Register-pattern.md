@@ -1,4 +1,4 @@
-To set target qubits where gates or control nodes, `.oracle` file uses `register pattern`. 
+The location of qubits within registers in `.oracle` files is described using the so-called `register pattern`.
 
 ## Set target qubits by indicating an integer
 `Register pattern` indicates the number of registers `[n-regs]` where the desired target qubits are placed, and for each register in the pattern, it indicates a register name (`[name-reg-1]`, `[name-reg-2]` etc.) and an integer (`[int-1]`, `[int-2]` etc.) that is converted into a bitstring:
