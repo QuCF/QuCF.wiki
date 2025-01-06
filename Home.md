@@ -2,12 +2,16 @@
 The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (text) file.
 
 ## Input file 
-* The input file, `[name].oracle`, is a plain text file. 
+* The input file, `[name_pr].oracle`, is a plain text file. 
 * Comments are indicated by the symbol `//`.  
 * This file has several sections describing constants, output options, quantum circuits, etc.
 * Several quantum circuits can be described in the same `.oracle` file but only one is simulated. 
 * A quantum circuit can be used as a subcircuit (block, oracle) of another circuit.
 * The qubits which should be addressed by a gate within a register are described using the so-called [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern).
+
+## Output files
+* Data (i.e. output quantum states, brief description of declared circuits, input data, etc.) are returned in the `[name_pr]_OUTPUT.hdf5` file.
+* `QuCF` can also return `.tex` files with saved structures of described circuit. 
 
 
 ## Assumptions
