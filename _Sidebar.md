@@ -11,10 +11,6 @@
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
     - [Compression gadgets](https://github.com/QuCF/QuCF/wiki/Compression-gadget)
     - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
-* [References](https://github.com/QuCF/QuCF/wiki/References)
-* [EVM](https://github.com/QuCF/QuCF/wiki/EVM)
-* [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
-* [OPT-LCHS](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
 * QSP/QSVT angles 
     - [Computing QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
     - [Computing QSVT angles](https://github.com/QuCF/QuCF/wiki/Computing-QSVT-angles)
@@ -22,7 +18,10 @@
 * Examples
     - [Example: simple circuit](https://github.com/QuCF/QuCF/tree/main/tests/test_simple_circuit)
     - [Example: matrix inversion](https://github.com/QuCF/QuCF/wiki/Example:-matrix-inversion)
-
+    - [Encoding 1D-1D Vlasov-Poisson system](https://github.com/QuCF/QuCF/wiki/EVM)
+    - [LCHS for modelig Koopman-von Neumann formulation](https://github.com/QuCF/QuCF/wiki/LCHS)
+    - [Near-optimal LCHS method](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
+* [References](https://github.com/QuCF/QuCF/wiki/References)
 
 
 
