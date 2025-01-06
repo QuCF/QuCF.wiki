@@ -17,6 +17,8 @@ The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (
 * A quantum circuit can have several registers.
 * The register size refers to the number of qubits in the register.
 * The first added register is the most significant and it is placed at the top of the circuit.
+* It is assumed that ancillary qubits have higher significance than non-ancillary qubits.
+In other words, ancillary qubits should always be placed at the top of a circuit. 
 
 
 
