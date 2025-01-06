@@ -4,7 +4,7 @@ gate CompressionGadget [gadget_name] [counter_qubits] [U] [qubits_U] <N_mult> [f
 ```
 Here, `gadget_name` is a unique arbitrary name of the gadget.
 The qubits `qubits_A` contain state and ancilla qubits to which the operator (subcircuit) `U` is applied.
-If the operator `U` block-encodes a matrix `A`, then the [compression gadget](https://arxiv.org/abs/2208.06941) computes a product of `N_mult` matrices `A`.
+If the operator `U` block-encodes a matrix `A`, then the compression gadget computes a product of `N_mult` matrices `A`.
 The action of the product on the initial state is entangled with the zero state on the ancillae of `U` and with the zero state on the qubits `counter_qubits`.
 The bit with the highest priority in `counter_qubits` is used for inner computations (to implement an adder).
 Here, the size of `counter_qubits` is `nc >= log2(N_mult) + 1`.
