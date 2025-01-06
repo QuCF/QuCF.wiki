@@ -8,6 +8,8 @@
 * [Section CIRCUIT_STRUCTURE](https://github.com/QuCF/QuCF/wiki/Section-CIRCUIT_STRUCTURE)
 * [Control nodes](https://github.com/QuCF/QuCF/wiki/Control-nodes)
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
+    - [Compression gadgets](https://github.com/QuCF/QuCF/wiki/Compression-gadget)
+    - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
 * [EVM](https://github.com/QuCF/QuCF/wiki/EVM)
 * [KvN-LCHS](https://github.com/QuCF/QuCF/wiki/LCHS)
