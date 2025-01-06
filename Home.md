@@ -11,7 +11,7 @@ The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (
 
 ## Output files
 * Data (i.e. output quantum states, brief description of declared circuits, input data, etc.) are returned in the `[name_pr]_OUTPUT.hdf5` file.
-* `QuCF` can also return `.tex` files with saved structures of described circuit. 
+* `QuCF` can also generate `.tex` files containing the saved structures of the described circuits. 
 
 
 ## Assumptions
