@@ -1,4 +1,4 @@
-## Compression gadget
+### Compression [gadget](https://quantum-journal.org/papers/q-2023-03-20-955/)
 ```
 gate CompressionGadget [gadget_name] [counter_qubits] [U] [qubits_U] <N_mult> [flag_step_output] end_gate
 ```
