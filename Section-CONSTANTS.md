@@ -9,6 +9,6 @@ END_CONSTANTS
 ```
 
 Here, one defines two constants: `nv = 4` and `par = 1.2`.
-The angle brackets (`<nv>`) are used to address the constant (`nv`).
+The angle brackets (e.g. `<nv>`) are used to address a constant.
 One can use constants to indicate gate parameters or the number of qubits in a register.
 **However, one cannot use constants to specify a number of registers in a register pattern.**
