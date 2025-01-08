@@ -16,7 +16,6 @@
     - [Phase estimation](https://github.com/QuCF/QuCF/wiki/Phase-Estimation)
     - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
     - [Helper gates](https://github.com/QuCF/QuCF/wiki/Helper-gates)
-    - [Compression gadgets](https://github.com/QuCF/QuCF/wiki/Compression-gadget)
 * QSP/QSVT angles 
     - [Computing QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
     - [Computing QSVT angles](https://github.com/QuCF/QuCF/wiki/Computing-QSVT-angles)
