@@ -1,8 +1,8 @@
-Gates and subcircuits within a circuit can be controlled by the states of other qubits, referred to here as **control nodes** or **control qubits**. 
+Gates and subcircuits in a circuit can be controlled by the states of other qubits, referred to here as **control nodes** or **control qubits**. 
 
 ## Control by unit or zero states
 To specify control nodes, use the keywords `control` and `ocontrol`:
-- `control` indicates the controlled operator (gate or subcircuit) takes action if the control qubits are in the unit state;
+- `control` indicates that the controlled operator (gate or subcircuit) takes action if the control qubits are in the unit state;
 - `ocontrol` indicates the dependence on the zero state of the control qubit. 
 
 ```
@@ -41,12 +41,12 @@ gate Y rx[0]  control_e rz 6            end_gate
 - `Y` takes action if `|0110>_rz`.
 
 
-## Group of gates controlled by the same control qubits (with-do)
+## Group of gates controlled by the same control qubits (with-do block)
 If several gates are controlled by the same control qubits, one can organize the gates in a group controlled by the required qubits.
 This allows one to avoid repeating the same control keywords for each gate.
 Such a group starts from the expression `with [rp] do` and ends with the keyword `end_with`:
 ```
-    with [rp]
+    with [rp] do
     ...
     end_with
 ```
@@ -65,9 +65,9 @@ with control_e c 1 do
     end_with 
 end_with
 ```
-- `Y` acts if `c[0] = 1` and `c[1] = 0`,
-- `H` acts if `c[0] = 1`, `c[1] = 0`, and `cc[0] = 1`,
-- `X` acts if `c[0] = 1`, `c[1] = 0`, `cc[1] = 1`, and `cc[2] = 0`.
+- `Y` acts if `|01>_c`,
+- `H` acts if `|01>_c` and `cc[0] = 1`,
+- `X` acts if `|01>_c`, `cc[1] = 1`, and `cc[2] = 0`.
 
 
 
