@@ -23,7 +23,7 @@ Here,
 
 
 ## Swap
-Exchange states between two sets of qubits:
+The gate exchanges states between two sets of qubits:
 ```
 gate swap [qubit_set_1] [qubit_set_2] end_gate
 ```
@@ -35,4 +35,3 @@ gate swap [qubit_set_1] [qubit_set_2] end_gate
 gate Rc [target_qubits] <az> <ay> [control] end_gate
 ```
 Here, `<az>` and `<ay>` are real scalars that can be defined in the section [`CONSTANTS`](https://github.com/QuCF/QuCF/wiki/Section-CONSTANTS).
-
