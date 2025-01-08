@@ -69,26 +69,7 @@ The qubit `q_sign` is inverted if the resulting difference is negative.
 The result is written to the qubits `qs_v1` and the sign qubit `q_sign`.
 
 
-## Swap
-Swap (exchange) states between two sets of qubits:
-```
-gate swap [qubit_set_1] [qubit_set_2] [control] end_gate
-```
 
-## Rc gate
-`Rc(az, ay) = Ry(ay).Rz(az)` can be used to encode a complex value `cos(ay/2)*exp(-i*az/2)`.
-```
-gate Rc [target_qubits] <az> <ay> [control] end_gate
-```
-Here, `<az>`, `<ay>` are constants that can be defined in the [CONSTANTS section](https://github.com/QuCF/QuCF/wiki/Section-CONSTANTS) or written directly as numbers.
-
-## Rc gate in a gadget
-```
-gate Rc_gadget [target_qubit] [counter_qubits] [filename_angles] [control] end_gate
-```
-This is a gate which is activated within compression gadget.
-If within compression gadget, this gate applies `Rc(az[ig], ay[ig])` to the `target_qubit` where `ig` is an integer index encoded as a bitstring on the `counter_qubits`.
-The angles should be provided in the `[filename_angles].hdf5` file.
 
 ## Compression gadget
 ```
