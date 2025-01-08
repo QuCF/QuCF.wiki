@@ -12,9 +12,10 @@
     - [Basic principles](https://github.com/QuCF/QuCF/wiki/Gates:-basic-principles)
     - [Simple gates](https://github.com/QuCF/QuCF/wiki/Simple-gates)
     - [Arithmetic operators](https://github.com/QuCF/QuCF/wiki/Arithmetic-quantum-operators)
+    - [Fourier transform](https://github.com/QuCF/QuCF/wiki/Fourier-transform)
+    - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
     - [Helper gates](https://github.com/QuCF/QuCF/wiki/Helper-gates)
     - [Compression gadgets](https://github.com/QuCF/QuCF/wiki/Compression-gadget)
-    - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
 * QSP/QSVT angles 
     - [Computing QSP angles for Hamiltonian simulations](https://github.com/QuCF/QuCF/wiki/QSP%E2%80%90Ham%E2%80%90angles)
     - [Computing QSVT angles](https://github.com/QuCF/QuCF/wiki/Computing-QSVT-angles)
