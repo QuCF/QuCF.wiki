@@ -9,6 +9,7 @@
     - [Section MAIN_CIRCUIT](https://github.com/QuCF/QuCF/wiki/Section-MAIN_CIRCUIT)
     - [Section CIRCUIT_STRUCTURE](https://github.com/QuCF/QuCF/wiki/Section-CIRCUIT_STRUCTURE)
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
+    - [Basic principles](https://github.com/QuCF/QuCF/wiki/Gates:-basic-principles)
     - [Compression gadgets](https://github.com/QuCF/QuCF/wiki/Compression-gadget)
     - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
 * QSP/QSVT angles 
