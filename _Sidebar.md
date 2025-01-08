@@ -11,6 +11,7 @@
 * [Gates](https://github.com/QuCF/QuCF/wiki/Gates)
     - [Basic principles](https://github.com/QuCF/QuCF/wiki/Gates:-basic-principles)
     - [Simple gates](https://github.com/QuCF/QuCF/wiki/Simple-gates)
+    - [Arithmetic operators](https://github.com/QuCF/QuCF/wiki/Arithmetic-quantum-operators)
     - [Compression gadgets](https://github.com/QuCF/QuCF/wiki/Compression-gadget)
     - [QSVT/QSP](https://github.com/QuCF/QuCF/wiki/QSVT)
 * QSP/QSVT angles 
