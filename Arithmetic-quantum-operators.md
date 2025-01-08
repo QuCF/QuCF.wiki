@@ -4,7 +4,7 @@
 gate incrementor [target_qubits] end_gate
 gate decrementor [target_qubits] end_gate
 ```
-Increment/decrement the integer encoded in the qubits `[target_qubits]`.
+The operator increments/decrements the integer encoded in the qubits `[target_qubits]`.
 
 EXAMPLE: 
 ```
@@ -18,14 +18,14 @@ END_CIRCUIT_STRUCTURE
 ```
 
 - Synonyms: `adder1`/`subtractor1`.
-- Similarly, one can use `adder2`, `adder3` (or `subtractor2`, `subtractor3`) to add (subtract) `2` and `3`, correspondingly. 
+- Similarly, one can use `adder2` and `adder3` (or `subtractor2` and `subtractor3`) to add (subtract) `2` and `3`, correspondingly. 
 
 
 ## Adder of a fixed unsigned integer
 ```
 gate AdderFixed [target_qubits] <predefined_uint> [carry_qubit] end_gate
 ```
-Add the unsigned integer `<predefined_uint>` to the unsigned integer encoded in the qubits `[target_qubits]`. 
+The operator adds the unsigned integer `<predefined_uint>` to the unsigned integer encoded in the qubits `[target_qubits]`. 
 - The gate writes the result back to `[target_qubits]` and to the carry qubit `[carry_qubit]`.
 - This is a slightly modified version of the adder presented in [Suau-21](https://dl.acm.org/doi/10.1145/3430030).
 
@@ -33,19 +33,20 @@ Add the unsigned integer `<predefined_uint>` to the unsigned integer encoded in 
 ```
 gate SubtractorFixed [target_qubits] <predefined_uint> [sign_qubit] end_gate
 ```
-Subtract the unsigned integer `<predefined_uint>` from the unsigned integer encoded in `[target_qubits]`. 
+The operator subtracts the unsigned integer `<predefined_uint>` from the unsigned integer encoded in the qubits specified by `[target_qubits]`. 
 - The gate writes the result back to `[target_qubits]`. 
-- The qubit `[sign_qubit]` is inverted if the resulting difference is negative.
+- The qubit `[sign_qubit]` is flipped if the resulting difference is negative.
 - The implementation of the gate is based on the `AdderFixed`.
 
 ## Comparison with a fixed unsigned integer
 ```
 gate ComparatorFixed [target_qubits] <predefined_uint> [qus_comp] end_gate
 ```
-The comparator inverts the most significant qubit in `[qus_comp]` if the unsigned integer `<predefined_uint>` is strictly larger than the unsigned integer `uint_targ` encoded in `[target_qubits]`. 
-- Hence, `qus_comp[-1]` is flipped when `uint_targ < predefined_uint`.
-- The pattern `[qus_comp]` must specify two qubits.
-- The least-significant qubit in `[qu_comp]` is used by `ComparatorFixed` for intermediate computations and it is left untouched by the operator.
+- Here, the pattern `[qus_comp]` specifies two qubits, named `c[0]` and `c[1]` here.
+- Assume that `c[0]` is initialized in the zero state.
+- `c[0]` is used by `ComparatorFixed` for intermediate computations and it is left untouched by the operator.
+- The comparator inverts `c[1]` if the unsigned integer `<predefined_uint>` is strictly larger than the unsigned integer `uint_targ` encoded in the qubits specified by `[target_qubits]`. 
+- Hence, `c[1]` is flipped when `uint_targ < predefined_uint`.
 - The qubits `[target_qubits]` are left untouched by the operator.
 
 The implementation of the gate is based on [Suau-21](https://dl.acm.org/doi/10.1145/3430030).
@@ -61,8 +62,8 @@ MAIN_CIRCUIT  U
 END_MAIN_CIRCUIT
 
 CIRCUIT_STRUCTURE U
-   gate ComparatorFixed x -1  4  c -1  end_gate  // the bit c[-1] will be flipped 
-   gate ComparatorFixed x -1  2  c -1  end_gate  // the bit c[-1] will be left untouched 
+   gate ComparatorFixed x -1  4  c -1  end_gate  // the bit c[1] will be flipped 
+   gate ComparatorFixed x -1  2  c -1  end_gate  // the bit c[1] will be left untouched 
 END_CIRCUIT_STRUCTURE
 ```
 
@@ -70,9 +71,9 @@ END_CIRCUIT_STRUCTURE
 ```
 gate adder [target_qubits_v1] [target_qubits_v2] [target_qubits_c]  end_gate
 ```
-Computes the sum `v1 + v2` where
-- the unsigned integer `v1` is encoded in the qubits specified by the pattern `target_qubits_v1`; 
-- the unsigned integer `v2` is encoded in the qubits specified by the pattern `target_qubits_v2`; 
+The operator computes the sum `v1 + v2` where
+- the unsigned integer `v1` is encoded in the qubits specified by the pattern `[target_qubits_v1]`; 
+- the unsigned integer `v2` is encoded in the qubits specified by the pattern `[target_qubits_v2]`; 
 - the sum `v1 + v2` is written to the qubits `[target_qubits_c[0], target_qubits_v2[:]]`;
 - the qubit `target_qubits_c[0]` stores the most-significant bit (carry bit) of the sum;
 - the patterns `[target_qubits_v1]`, `[target_qubits_v2]`, and `[target_qubits_c]` must specify the same number of qubits.
@@ -81,10 +82,10 @@ Computes the sum `v1 + v2` where
 ```
 gate subtractor [target_qubits_v1] [target_qubits_v2] [target_qubits_c] end_gate
 ```
-Computes the difference `v2 - v1` where 
+The operator computes the difference `v2 - v1` where 
 - the unsigned integers `v1` and `v2` are encoded in the qubits specified by the patterns `[target_qubits_v1]` and `[target_qubits_v2]`, respectively;
 - the result is written to the qubits `[target_qubits_c[0], target_qubits_v2[:]]`;
-- if the difference is negative, then the operator inverts `target_qubits_c[0]`, i.e. the least-significant bit in the register `[target_qubits_c]`;
+- if the difference is negative, then the operator inverts `target_qubits_c[0]`, i.e. the least-significant qubit in the pattern `[target_qubits_c]`;
 - the patterns `[target_qubits_v1]`, `[target_qubits_v2]`, and `[target_qubits_c]` must specify the same number of qubits.
 
 
@@ -92,13 +93,15 @@ Computes the difference `v2 - v1` where
 ```
 gate adder_qft [qs_v1] [qs_v2] [q_carry] end_gate
 ```
-Add the unsigned integer stored in the qubits `[qs_v2]` to the unsigned integer encoded in the qubits `[qs_v1]`. 
+The operator adds the unsigned integer stored in the qubits `[qs_v2]` to the unsigned integer encoded in the qubits `[qs_v1]`. 
 - The result is written back to the qubits `[qs_v1]` and the carry qubit `[q_carry]`.
 
 ## Subtractor by using QFT
 ```
 gate subtractor_qft [qs_v1] [qs_v2] [q_sign] end_gate
 ```
-Subtract the unsigned integer stored in the qubits `[qs_v2]` from the unsigned integer stored in `[qs_v1]`.
-- The result is written back to the qubits `[qs_v1]` and the sign qubit `[q_sign]`.
-- The qubit `[q_sign]` is flipped if the resulting difference is negative.
+The operator computes `v1 - v2` where
+- the unsigned integer `v1` is encoded in the qubits `[qs_v1]`;
+- the unsigned integer `v2` is encoded in the qubits `[qs_v2]`;
+- the result is written back to the qubits `[qs_v1]` and the sign qubit `[q_sign]`;
+- the qubit `[q_sign]` is flipped if the resulting difference is negative.
