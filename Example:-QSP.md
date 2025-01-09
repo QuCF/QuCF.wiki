@@ -1,0 +1,3 @@
+## Example: Hamiltonian simulation using the QSP circuit
+An example demonstrating the Hamiltonian simulation using the QSP circuit can be found in this [directory](https://github.com/QuCF/QuCF/tree/main/tests/qsp-hamiltonian/hermitian).
+Reading and post-processing of this simulation can be performed using this [notebook](https://github.com/QuCF/scripts-py/blob/main/jupyter-notebooks/tests/test-hamiltonian.ipynb).
