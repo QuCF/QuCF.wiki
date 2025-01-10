@@ -10,5 +10,5 @@ gate PE [target_qubits_of_A] [A] [INIT] [reg-y] end_gate
     - Each bitstring of the qubits specified by the pattern`[reg-y]` encodes an integer `y`. 
     - The bitstring with the highest amplitude encodes `y` related to $\phi_A$.
 - Once, the integer `y` is measured, the eigenphase $\phi_A$ can be computed in the following way</br>
-$\phi_A = y2\pi/2^{n_y}$</br>
+$\phi_A = 2\pi y/2^{n_y}$</br>
 where $n_y$ is the number of qubits in `[reg_y]`.
