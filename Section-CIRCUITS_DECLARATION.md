@@ -12,6 +12,7 @@ END_CIRCUITS_DECLARATION
 - One can omit `[n-registers]`, if it is equal to `1`.
 - If `[flag-ancilla] = 0`, then the corresponding register contains non-ancillary qubits (also called state qubits).
 - If `[flag-ancilla] = 1`, then the corresponding register contains ancillary qubits.
+- The leftmost register is the most significant and it is placed at the top of the circuit.
 - The registers containing state qubits must be positioned on the rightmost side. i.e. these registers should be the least-significant.
 
 Example:
