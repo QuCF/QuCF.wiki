@@ -1,0 +1,3 @@
+## Example: estimating eigenphases of unitary operators
+Examples of estimating 1- and 3-qubit unitary operators are given [here](https://github.com/QuCF/QuCF/tree/main/tests/test_phase_estimation), in `PE1.oracle` and `PE3.oracle`, correspondingly.
+The post-processing of these simulations are given in this [script](https://github.com/QuCF/scripts-py/blob/main/jupyter-notebooks/tests/test_phase_estimation.ipynb). 
