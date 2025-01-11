@@ -20,7 +20,6 @@ The `QuCF` framework constructs and emulates quantum circuits described in `.ora
 * The order of qubits (registers) within [register pattern](https://github.com/QuCF/QuCF/wiki/Register-pattern) is not taken into account, i.e. the qubits within the pattern are sorted automatically.
 * A quantum circuit can have several registers.
 * The register size refers to the number of qubits in the register.
-* The first added register is the most significant and it is placed at the top of the circuit.
 * It is assumed that ancillary qubits have higher significance than non-ancillary qubits.
 In other words, ancillary qubits should always be placed at the top of a circuit. 
 
