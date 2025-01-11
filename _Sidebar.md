@@ -24,6 +24,7 @@
     - [Example: simple circuit](https://github.com/QuCF/QuCF/tree/main/tests/test_simple_circuit)
     - [Example: Hamiltonian simulation with QSP](https://github.com/QuCF/QuCF/wiki/Example:-QSP)
     - [Example: matrix inversion](https://github.com/QuCF/QuCF/wiki/Example:-matrix-inversion)
+    - [Example: phase estimation](https://github.com/QuCF/QuCF/wiki/Example:-phase-estimation)
     - [Encoding 1D-1D Vlasov-Poisson system](https://github.com/QuCF/QuCF/wiki/EVM)
     - [LCHS for modelig Koopman-von Neumann formulation](https://github.com/QuCF/QuCF/wiki/LCHS)
     - [Near-optimal LCHS method](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
