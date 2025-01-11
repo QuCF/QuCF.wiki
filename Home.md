@@ -1,5 +1,5 @@
 # QuCF
-The `QuCF` constructs and emulates a quantum circuit described in an `.oracle` (text) file.
+The `QuCF` framework constructs and emulates quantum circuits described in `.oracle` (text) files.
 
 ## Input file 
 * The input file, `[name_pr].oracle`, is a plain text file. 
