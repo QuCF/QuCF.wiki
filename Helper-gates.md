@@ -17,7 +17,7 @@ The available options for `[selector]` can be found by looking for the variable 
 gate SIN [t] <alpha0> <alpha1> [c] end_gate
 ```
 The operator computes the values $\sin(x_j)$ where</br> 
-    $x_j = \alpha_0 + j\, dx,\quad j = 0,1,2,\dots (N_x-1),\quad N_x = 2^{n_c}, \quad dx = 2\alpha_1/N_x$.
+    $x_j = \alpha_0 + j dx,\quad j = 0,1,2,\dots (N_x-1),\quad N_x = 2^{n_c}, \quad dx = 2\alpha_1/N_x$.
 - The pattern `[t]` specifies the target qubit of the operator.
 - The pattern `[c]` specifies the qubits which encode the index $j$.
 - $n_c$ is the number of the qubits `[c]`.
