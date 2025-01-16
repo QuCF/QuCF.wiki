@@ -26,7 +26,7 @@ Flag `flag_tex`:
 Integer `tex-CL` is the length of each row in the `.tex` file. By default, `10`.
 
 Flag `flag_matrix`: 
-- if `1`, QuCF constructs a square matrix corresponding to the top left block of the circuit unitary matrix;
+- if `1`, QuCF constructs a square matrix corresponding to the top left block of the circuit transposed unitary matrix;
 - in other words, the returned matrix corresponds to the (nonunitary) matrix entangled with the zero states of ancillary qubits;
 - the size of the returned matrix (i.e the number of rows) is determined by the total number of non-ancillary qubits;
 - it is assumed that all non-ancillary qubits are less significant than ancillary qubits;
