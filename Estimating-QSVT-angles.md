@@ -1,6 +1,6 @@
 # Estimation technique
 The notebook for computing metaparameters is [here](https://github.com/QuCF/scripts-py/blob/estimating-QSVT-angles/tools/MI-pars-for-est-qsvt.ipynb).
-The sets of pre-computed high-precision QSVT angles used for computing the metaparameters can be found [here](https://github.com/QuCF/scripts-py/tree/main/tools/QSVT-angles/inversion/ref-angles-5).
+The sets of pre-computed high-precision QSVT angles used for computing the metaparameters can be found [here](https://github.com/QuCF/scripts-py/tree/estimating-QSVT-angles/tools/QSVT-angles/inversion/ref-angles-5).
 
 The reconstruction of QSVT angles for a target condition number is performed [here](https://github.com/QuCF/scripts-py/blob/estimating-QSVT-angles/tools/MI-est-qsvt.ipynb).
 
