@@ -28,6 +28,7 @@
     - [Encoding 1D-1D Vlasov-Poisson system](https://github.com/QuCF/QuCF/wiki/EVM)
     - [LCHS for modelig Koopman-von Neumann formulation](https://github.com/QuCF/QuCF/wiki/LCHS)
     - [Near-optimal LCHS method](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
+    - [Stepanoff flow](https://github.com/QuCF/QuCF/wiki/Stepanoff-flow-on-a-torus)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
 
 
