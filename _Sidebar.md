@@ -29,6 +29,7 @@
     - [LCHS for modelig Koopman-von Neumann formulation](https://github.com/QuCF/QuCF/wiki/LCHS)
     - [Near-optimal LCHS method](https://github.com/QuCF/QuCF/wiki/OPT%E2%80%90LCHS)
     - [Stepanoff flow](https://github.com/QuCF/QuCF/wiki/Stepanoff-flow-on-a-torus)
+    - [Piecewise Carleman embedding](https://github.com/QuCF/QuCF/wiki/Piecewise-Carleman-embedding)
 * [References](https://github.com/QuCF/QuCF/wiki/References)
 
 
