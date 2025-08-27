@@ -2,7 +2,7 @@
 Create a folder `[QuCF]`, then:
 ```
     cd [QuCF] 
-    git clone git@github.com:QuCF/QuCF.git
+    git clone https://github.com/QuCF/QuCF.git
     cd QuCF/build_qucf
     source tobuild
     make
